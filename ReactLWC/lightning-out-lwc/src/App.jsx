@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
-const SALESFORCE_APP_ID    = "";
-const FRONTDOOR_URL        = "";
+const SALESFORCE_APP_ID    = "06PgL0000059i5N";
+const FRONTDOOR_URL        = "https://orgfarm-77b88cd09f-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=https://orgfarmdomain-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgL000000mKpU!AQEAQFCDYJ2CWRObplZuhnbhordfFyJkgdjbyHx3dlrbCSMoQSaKoBF8d9jevyt_VoDa9fgbCcE1UOllmI0ASHmQpq_d4tGg";
 const LWC_COMPONENT        = "c-account-finder"; // kebab-case of your LWC name
 
 export default function App() {
